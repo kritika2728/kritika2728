@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kritika Singh
 
-<!--
-**kritika2728/kritika2728** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA student at Sunbeam College for Women, Varanasi. I work with data, digital marketing, human resources and content writing.
 
-Here are some ideas to get you started:
+## Internship Experience
+- Data Analytics Intern
+- Digital Marketing Intern
+- Human Resource Intern
+- Content Writing Intern
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Tools
+- MS Excel
+- MS PowerPoint
+- MS Word
+- Canva
+- Data Analysis (EDA, Sentiment Analysis)
+- Content Writing
+
+## Projects
+- [Sentiment Analysis](https://github.com/kritika2728/Sentiment_analysis_kritika)
+- [EDA Project](https://github.com/kritika2728/EDA_project_kritika)
+- Digital Marketing Assignment
+
+## Contact
+- Email: singhkritika8738@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kritika-singh-2b71803b3
